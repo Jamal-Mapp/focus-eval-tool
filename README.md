@@ -32,10 +32,14 @@ pip install -r requirements.txt
 
 ## Usage 
 Open focus_eval.py and insert your Unsplash Developer Access Key:  
+```python
 ACCESS_KEY = "YOUR_UNSPLASH_API_KEY"  
+```
 
 Run the script   
+```bash
 python focus_eval.py  
+```
 
 The script will:  
 - Download 10 random images from Unsplash  
